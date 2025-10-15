@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { FaArrowLeft } from "react-icons/fa";
-import { assets } from '../assets/assets'
+import { assets } from "../assets/assets";
 
 export default function NotFoundPage() {
   return (
@@ -13,13 +13,14 @@ export default function NotFoundPage() {
         className="text-center"
       >
         <h1 className="text-6xl font-extrabold mb-4 text-red-600 dark:text-red-500">
-          404
+          404 
         </h1>
         <h2 className="text-2xl md:text-3xl font-semibold mb-4">
           Oops! Page not found.
         </h2>
         <p className="mb-6 text-gray-600 dark:text-gray-400 max-w-md mx-auto">
-          The page you're looking for doesn't exist or has been moved. Let's get you back home!
+          The page you're looking for doesn't exist or has been moved. Let's get
+          you back home!
         </p>
         <Link
           to={"/"}
